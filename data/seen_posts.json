@@ -16,7 +16,7 @@
   "https://a16z.com/announcement/investing-in-boltz": {
     "content_hash": "e7a6fa420ece7cace23f4df76279ae21bad7e6ffec656bb4ced1d1e56097c291",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Boltz",
     "vc_firm": "a16z"
   },
@@ -51,15 +51,22 @@
   "https://a16z.com/announcement/investing-in-embo": {
     "content_hash": "9e8e45ac18ce5616f7b368d21f95f0756a6bfd69f157f596a9495891056d3354",
     "first_seen": "2026-11-29T21:09:27.451833",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Embo",
     "vc_firm": "a16z"
   },
   "https://a16z.com/announcement/investing-in-first-person-labs": {
     "content_hash": "f0634d0d1ed281120bfee6d38a6577423beb1dc12465f454886e68af7ad73558",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in First Person Labs",
+    "vc_firm": "a16z"
+  },
+  "https://a16z.com/announcement/investing-in-formal": {
+    "content_hash": "63cc3df3bb1aaa869351ebd1ee39b497f04fddae2ad7b04b1682cd841f741cdb",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in Formal",
     "vc_firm": "a16z"
   },
   "https://a16z.com/announcement/investing-in-general-medicine": {
@@ -90,6 +97,13 @@
     "title": "Investing in Highstock",
     "vc_firm": "a16z"
   },
+  "https://a16z.com/announcement/investing-in-kaon": {
+    "content_hash": "3da3a51995eacaabcb3e0dd2d39f2efb8910637fa81b70ab0ecac3fc3a646719",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in Kaon",
+    "vc_firm": "a16z"
+  },
   "https://a16z.com/announcement/investing-in-lightfield": {
     "content_hash": "fcb38e8af061a6b7febe5937a689c7d17967c56f70a3a7ed171e7efcabe62f22",
     "first_seen": "2026-09-13T16:50:43.937878",
@@ -100,7 +114,7 @@
   "https://a16z.com/announcement/investing-in-linq": {
     "content_hash": "2e71f39d4afda2bacac3037a6d8b630eee4b6649e63bbe78b4f465ef3216eda6",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Linq",
     "vc_firm": "a16z"
   },
@@ -142,7 +156,7 @@
   "https://a16z.com/announcement/investing-in-pure": {
     "content_hash": "f3eb6d72522cffb8f4c21f42e2c372450188a8431d9c4011af8b29e22970d30d",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Pure",
     "vc_firm": "a16z"
   },
@@ -151,6 +165,13 @@
     "first_seen": "2026-08-08T15:00:21.573483",
     "last_seen": "2026-09-20T16:41:27.713262",
     "title": "Investing in Runta",
+    "vc_firm": "a16z"
+  },
+  "https://a16z.com/announcement/investing-in-tacit-labs": {
+    "content_hash": "710218a65a5b84fe5a9fcf0a2bcf71568068e5a2779f1e4486c58240a3c5d61e",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in Tacit Labs",
     "vc_firm": "a16z"
   },
   "https://a16z.com/announcement/investing-in-tutor-intelligence": {
@@ -167,6 +188,13 @@
     "title": "Investing in TypeSafe AI",
     "vc_firm": "a16z"
   },
+  "https://a16z.com/announcement/investing-in-valkai": {
+    "content_hash": "4c6836acfd342ad2ced4ba5268013eaaec6cc4b77ce3b6714935f914eee9036c",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in Valkai",
+    "vc_firm": "a16z"
+  },
   "https://a16z.com/announcement/investing-in-vals": {
     "content_hash": null,
     "first_seen": "2026-08-16T13:30:35.758724",
@@ -181,6 +209,13 @@
     "title": "Investing in Volta",
     "vc_firm": "a16z"
   },
+  "https://a16z.com/announcement/investing-in-world-mechanics": {
+    "content_hash": "5f022a5e8b060c082e6657cade3678193684ce33cbd25f9af8592aefa8d02c2e",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in World Mechanics",
+    "vc_firm": "a16z"
+  },
   "https://contrary.com/blog/announcing-2025-tech-trends-report": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
@@ -191,21 +226,21 @@
   "https://contrary.com/blog/class-of-2026": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Class of 2026",
     "vc_firm": "Contrary"
   },
   "https://contrary.com/blog/class-of-2027": {
     "content_hash": "0607837396b13a437ec0d9e2ebc19714db488d5d438bc1a68bb66a563a791e74",
     "first_seen": "2026-11-01T18:16:09.107967",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Class of 2027",
     "vc_firm": "Contrary"
   },
   "https://contrary.com/blog/investing-in-base-power": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Base Power",
     "vc_firm": "Contrary"
   },
@@ -219,7 +254,7 @@
   "https://contrary.com/blog/investing-in-dualentry": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in DualEntry",
     "vc_firm": "Contrary"
   },
@@ -233,21 +268,21 @@
   "https://contrary.com/blog/investing-in-fsh": {
     "content_hash": "f9732a0818aa67188d3144339281b3d82e9af9a9832c6f105ca410de1d38b691",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in FSH",
     "vc_firm": "Contrary"
   },
   "https://contrary.com/blog/investing-in-marble": {
     "content_hash": "f1cf4a627ede0128147ea71895e59472bb16454258a981b71765b809160c70a2",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Marble",
     "vc_firm": "Contrary"
   },
   "https://contrary.com/blog/investing-in-voltra": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Investing in Voltra",
     "vc_firm": "Contrary"
   },
@@ -261,14 +296,14 @@
   "https://contrary.com/blog/venture-partner-apps-2025": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Venture Partner Applications 2025",
     "vc_firm": "Contrary"
   },
   "https://contrary.com/blog/venture-partner-apps-2026": {
     "content_hash": "5650a4977fb096dec70da74e5cd7e370a83c5ec77fef250b5827373eb37266db",
     "first_seen": "2026-08-30T17:12:46.754564",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Venture Partner Applications 2026",
     "vc_firm": "Contrary"
   },
@@ -296,49 +331,49 @@
   "https://designerfund.com/blog/ai-design-anthropic": {
     "content_hash": "5a41b88f4818bfb49cfa8bce099d34de4a0d71db586df291e5328ef3b5be9c60",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "When code is no longer the constraint: Inside Anthropic\u00e2\u0080\u0099s design team",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/ai-design-linear": {
     "content_hash": "d8e481b6157c06bf5ecd7bd73b261fcdad0ff37cce835eec2a0a65ecf10366c5",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How tech\u00e2\u0080\u0099s most craft-obsessed team uses AI: Inside design at Linear",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/ai-design-shopify": {
     "content_hash": "77956b1626c3709f03b3dc1f35f52f76cd8ecebb4b022bfdb027b4f388f6e152",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How to grow as a designer when AI is changing everything: Inside design at Shopify",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/ai-design-sierra": {
     "content_hash": "bc3581eb6ad0cf26b5c8cda14f91fdad64ad4a6ed2803377b7efafd602ba39ff",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Sierra's design team keeps up with an engineering org 20x its size",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/ai-design-stripe": {
     "content_hash": "967ee3315d22677e75f2dd81f02fb84c6e813914e9612c550dc5e7c649b1b383",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Stripe creates room for good ideas to spread",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/ai-in-design-2026": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI in Design 2026: The inflection point is here",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/announcing-adora": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Announcing Adora: Product visibility at velocity",
     "vc_firm": "Designer Fund"
   },
@@ -359,7 +394,7 @@
   "https://designerfund.com/blog/climate-tech-primer-for-founders": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Climate Tech Primer for Founders",
     "vc_firm": "Designer Fund"
   },
@@ -380,77 +415,77 @@
   "https://designerfund.com/blog/designer-founders-cecilia-uhr": {
     "content_hash": "92ee17021e28757b4349268ef266f6caef6bd39a5bea57e491dbdc5245075743",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From agency to designer founder: Bezi\u00e2\u0080\u0099s Cecilia Uhr on pivots, grit, and building with taste",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-evan-sharp": {
     "content_hash": "552572f95637761e6be9e86e32e6852d9643bf00b4b878f0599307f623b79d4e",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Anti-Silicon Valley playbook: Evan Sharp on following love over logic",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-jeff-anders": {
     "content_hash": "57281f534287482dda45a2b71b3ae0b658c5e1ded843145cc31580851b1035a5",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Ambrook's Blueprint for Design-First Company Building",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-jessica-hische": {
     "content_hash": "fe679f701a86cdf9dd28eefd421b7b4bca14a60075f308b660c115931d55c7d0",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Lettering artist to software founder: Jessica Hische on founding Studioworks",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-jonathan-arena": {
     "content_hash": "97378c659590941713b3ea270c8637448ac01cdc7803d04284cf1e1df4b0e759",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building the Intelligent Web: Jonathan Arena on Design at the AI Frontier",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-leif-abraham": {
     "content_hash": "e794846c6ea87b1843501e5b2dee6cbcfca9b1087a8fb015da030dd31ae50ee4",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building for Believers: Leif Abraham on Public's Long Game",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-sam-hashemi": {
     "content_hash": "632c389d475e1b767098730254aeccd5700ed4d2914ac4a9e2f1b2c6f18a178f",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Felt's Sam Hashemi on when to ignore customer feedback, using work trials to hire, and why more designers need to do sales",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-founders-stephen-haney": {
     "content_hash": "16b2a773b62515a52f908edd30c15b5bd1f86a9c840d51018031061cd14bf501",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Paper\u00e2\u0080\u0099s playbook: Stephen Haney on building a design tool for the agent era",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/designer-fund-guide-to-fundraising": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Designer Fund\u00e2\u0080\u0099s Guide to Designing Your Fundraising Process",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/embedding-design-into-the-fiber-of-fintech": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Embedding Design into the Fiber of Fintech",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/four-shifts-designers-cant-ignore-in-the-age-of-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Four Shifts Designers Can\u00e2\u0080\u0099t Ignore in the Age of AI",
     "vc_firm": "Designer Fund"
   },
@@ -471,7 +506,7 @@
   "https://designerfund.com/blog/how-to-succeed-as-a-design-manager-at-a-startup": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How to Succeed as a Design Manager at a Startup",
     "vc_firm": "Designer Fund"
   },
@@ -499,7 +534,7 @@
   "https://designerfund.com/blog/launching-the-designer-fund-application": {
     "content_hash": "d734b2a4acbfeb20cb7d4b712d395e34ebbd14b36145e5d9d63da1c5c455f3ed",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Launching the Designer Fund Application, reviewed by Mason",
     "vc_firm": "Designer Fund"
   },
@@ -513,35 +548,35 @@
   "https://designerfund.com/blog/the-comprehensive-guide-to-building-your-startups-design-team": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Comprehensive Guide to Building Your Startup Design Team",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/the-designers-guide-to-building-a-winning-vc-pitch-deck": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Designer Fund\u00e2\u0080\u0099s Guide to Building a Winning VC Pitch Deck",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/the-roi-of-branding": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The ROI of Branding: Best Practices for a High-Impact Project",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/weavy-figma": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "A Match Made in Heaven: Weavy Joining Figma",
     "vc_firm": "Designer Fund"
   },
   "https://designerfund.com/blog/welcome-jackie-berardo-to-designer-fund-investment-team": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Welcome Jackie Berardo to the Designer Fund Investment Team",
     "vc_firm": "Designer Fund"
   },
@@ -555,7 +590,7 @@
   "https://designerfund.com/blog/what-you-need-to-know-before-becoming-a-designer-founder": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "What You Need to Know Before Becoming a Designer Founder",
     "vc_firm": "Designer Fund"
   },
@@ -576,168 +611,168 @@
   "https://greylock.com/blog/congratulations-chronosphere-paloaltonetworks": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Congrats, Chronosphere and Palo Alto Networks!",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/congratulations-figma-nyse-fig": {
     "content_hash": "e1fc61a464f4bf87c5f6fb89efdb772d07af120fdee43edd274f2ccd843059fa",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Congratulations, Figma! (NYSE: FIG)",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/congratulations-predibase-and-rubrik": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Congratulations, Predibase and Rubrik!",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/congratulations-to-dazz-and-wiz": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Congratulations to Dazz and Wiz!",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/from-clicks-to-clarity": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Paramark: From Clicks to Clarity",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-airops-the-system-of-action-for-organic-growth": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing AirOps: The System of Action for Organic Growth",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-altara-ai-for-the-physical-sciences": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Altara: AI for the Physical Sciences",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-antioch-the-simulation-platform-for-physical-ai": {
     "content_hash": "8bcce7d6620afdaee9cbb240feaaf923c5cf0fcf381826ebfbb0de928663f729",
     "first_seen": "2026-09-13T16:50:43.937878",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Antioch: The Simulation Platform for Physical AI",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-aspora-the-financial-super-app-for-the-global-diaspora": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Aspora: The Financial Super App for the Global Diaspora",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-axiamatic-ai-for-enterprise-transformation": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Axiamatic: AI for Enterprise Transformation",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-cogent-ai-agents-for-vulnerability-management": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Cogent: AI Agents for Vulnerability Management",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-cylake-ai-native-cybersecurity-with-total-data-sovereignty": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Cylake: AI-Native Cybersecurity with Total Data Sovereignty",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-fable-ai-native-human-risk-management": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Fable: AI-Native Human Risk Management",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-greenlite-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Greenlite AI: AI Workforce to Fight Financial Crime",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-highstock": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Highstock: Revolutionizing Cross-Border Commerce",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-netic-the-ai-revenue-engine-for-americas-essential-services": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Netic: The AI Revenue Engine For America\u2019s Essential Services",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-niteshift-the-full-stack-cloud-for-coding-agents": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Niteshift: The Full-Stack Cloud for Coding Agents",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-oak-the-ai-native-indentity-operating-system": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Oak: The AI-Native Identity Operating System",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-parallax-the-ai-energy-company": {
     "content_hash": "72d0c47e091126cbe86064129f3707b8ffa326ceb26581bcebbf982c69b1c0ff",
     "first_seen": "2026-10-04T17:18:25.837004",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Parallax: The AI Energy Company",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-resolve": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Resolve: An AI Production Engineer",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-superme-the-ai-native-professional-network": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing SuperMe: The AI-Native Professional Network",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/introducing-tenzai-autonomous-ai-hackers": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Tenzai: Autonomous AI Hackers",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/mandolin-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Mandolin: AI Teammates for Healthcare",
     "vc_firm": "Greylock"
   },
   "https://greylock.com/blog/our-investment-in-tin-can-the-landline-is-a-network-again": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Introducing Tin Can: The Landline is a Network Again",
     "vc_firm": "Greylock"
   },
@@ -1290,7 +1325,7 @@
   "https://www.accel.com/news/a-decade-of-owning-less-living-more-celebrating-rentomojo-s-ipo": {
     "content_hash": "6ca80f0ec8c5f00cfccc8549e6e431184cbc2230fa791a0dd777066471ef6cb1",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "A Decade of Owning Less, Living More: Celebrating Rentomojo's IPO",
     "vc_firm": "Accel"
   },
@@ -1304,7 +1339,7 @@
   "https://www.accel.com/news/accel-leads-depthfirsts-series-a-securing-the-worlds-software": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Accel Leads depthfirst\u2019s Series A: Securing the World\u2019s Software",
     "vc_firm": "Accel"
   },
@@ -1318,7 +1353,7 @@
   "https://www.accel.com/news/accel-leads-zeds-series-a-a-neobank-for-a-new-generation": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Accel leads Zed\u2019s Series A: A Neobank for a New Generation",
     "vc_firm": "Accel"
   },
@@ -1346,14 +1381,14 @@
   "https://www.accel.com/news/ai-that-knows-what-your-team-knows": {
     "content_hash": "4b9f541b78ed3535ffb816a00dc54eb85cde78280418a3e6cd20e009d3e6bb72",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI That Knows What Your Team Knows",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/anthropic-what-once-felt-distant-is-now-everyday": {
     "content_hash": "5a3ada3462ee01b64dafd3d75de75da7cab230a0985ec131fc8d94b2bcdde85f",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Anthropic: What once felt distant is now everyday",
     "vc_firm": "Accel"
   },
@@ -1367,35 +1402,35 @@
   "https://www.accel.com/news/bracing-for-the-silver-tsunami-our-seed-investment-in-hera": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Bracing for the Silver Tsunami: Our Seed Investment in Hera",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/building-the-ai-native-identity-operating-system-why-we-re-backing-oak": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building the AI-Native Identity Operating System: Why We're Backing Oak",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/building-the-foundation-for-modern-medicine-our-series-b-investment-in-forus": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building the Foundation for Modern Medicine: Our Series B Investment in Forus",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/celebrating-moneyview-s-ipo-expanding-credit-access-for-bharat": {
     "content_hash": "1379ad71a475a4be59bdcbd6e8b06defecf90b23ebc931fbcde13aa5366acd80",
     "first_seen": "2026-10-04T17:18:25.837004",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Celebrating Moneyview\u2019s IPO: Expanding Credit Access for Bharat",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/cloudflare-voidzero-the-next-chapter-for-javascript-tooling": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Cloudflare + VoidZero: The Next Chapter for JavaScript Tooling",
     "vc_firm": "Accel"
   },
@@ -1409,42 +1444,42 @@
   "https://www.accel.com/news/cognition-acquires-tierzero-building-the-autonomous-engineering-agent": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Cognition Acquires TierZero: Building the Autonomous Engineering Agent",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/congratulations-to-amagi-on-its-ipo": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Congratulations to Amagi on its IPO",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/cyera-oasis-securing-the-ai-native-enterprise": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Cyera + Oasis: Securing the AI-Native Enterprise",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/fractile-the-future-of-ai-inference": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fractile: The future of AI inference",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/graphite-cursor-one-engineering-platform-for-the-ai-era": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Graphite + Cursor: One Engineering Platform for the AI Era",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/leading-agave-s-series-a-ai-infrastructure-for-the-construction-industry": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Leading Agave's Series A: AI Infrastructure for the Construction Industry",
     "vc_firm": "Accel"
   },
@@ -1465,28 +1500,35 @@
   "https://www.accel.com/news/our-investment-in-ando-modern-messaging-for-teams-and-agents": {
     "content_hash": "c2c4cba29bcc98742fd501d26611b2400a873596d1c08ebc3694607c99d90cac",
     "first_seen": "2026-09-27T17:31:13.106426",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Ando: Modern Messaging for Teams and Agents",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-arda": {
     "content_hash": "11de0e6631cdb1f5ad01acef4a9d30484a63991903f97cd5802af6cba46485f0",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Arda",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-axle-energy-turning-everyday-energy-devices-into-grid-scale-flexibility": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Axle Energy: Turning Everyday Energy Devices into Grid-Scale Flexibility",
+    "vc_firm": "Accel"
+  },
+  "https://www.accel.com/news/our-investment-in-blue-origin": {
+    "content_hash": "bc2b9dc19df3679909f52fb415212aafd6a2f172f4f59b03f7e249a675f4ec9e",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Our Investment in Blue Origin",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-ciridae-serving-the-99-of-businesses-ai-has-left-behind": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment In Ciridae: Serving the 99% of Businesses AI Has Left Behind",
     "vc_firm": "Accel"
   },
@@ -1514,28 +1556,28 @@
   "https://www.accel.com/news/our-investment-in-legora-the-legal-ai-operating-system": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Legora: The Legal AI Operating System",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-linear-the-digital-connectivity-between-engineers-and-agents": {
     "content_hash": "4ad0724873db70f0e6d87cce6920d08379889047d9fe57d8ef77b27163ba818f",
     "first_seen": "2026-08-30T17:12:46.754564",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Deepening Our Investment in Linear: The digital connectivity between engineers and agents",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory": {
     "content_hash": "b0b04b45f5de352f4c218c8b1578a3143accaa2ebd617be1a7810fb4e64eb324",
     "first_seen": "2026-11-29T21:09:27.451833",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Marlowe: The Multi-Silicon AI Factory",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-modal": {
     "content_hash": "b711c3fb606f775ece93cc6d62202892636362e0cc75ddd35d6c4fd91267f2dc",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Modal",
     "vc_firm": "Accel"
   },
@@ -1549,84 +1591,84 @@
   "https://www.accel.com/news/our-investment-in-nova-bringing-frontier-intelligence-to-every-enterprise-system": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Nova: Bringing Frontier Intelligence to Every Enterprise System",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-origin-bringing-physical-ai-to-the-built-world": {
     "content_hash": "7d91876c25c79ac3d4fa6b0ff95873b24e2c6896ddc2964548b8093614f47431",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our investment in Origin",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-paper-the-ai-native-design-space": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Paper: The AI-Native Design Space",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-perceptic-the-ai-operating-system-for-drug-discovery-and-development": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Perceptic: The AI Operating System for Drug Discovery and Development",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-radixark-building-the-open-infrastructure-for-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in RadixArk: Building the Open Infrastructure for AI",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-se3-spatial-intelligence-for-autonomous-systems": {
     "content_hash": "b7ee19064e57c255fccf9c8b5fa1583cade6a4e024adc565f891880280bfe7ca",
     "first_seen": "2026-11-15T19:15:03.083311",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our investment in SE3: Spatial intelligence for autonomous systems",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-tolmo": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our investment in Tolmo: AI security agents with production context",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-investment-in-twenty-industrial-scale-cyber-defense": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Twenty: Industrial-Scale Cyber Operations",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-seed-investment-in-atira-the-ai-orchestration-layer-for-industrial-sales-engineering": {
     "content_hash": "0496bb70160f9ebf06ea4edbeb580328be6ea4f3d914cf9e4fd8603f8b3bab88",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Seed Investment in Atira: The AI Orchestration Layer for Industrial Sales Engineering",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-seed-investment-in-keenable-search-infrastructure-for-better-ai-agents": {
     "content_hash": "4c5078f936f0d2d3909de5cc3d7071afe970e00bf4352ec831944e34cad2376d",
     "first_seen": "2026-08-30T17:12:46.754564",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Seed Investment in Keenable: Search Infrastructure for better AI Agents",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-series-b-in-permitflow-breaking-the-construction-bottleneck-with-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Series B in PermitFlow: Breaking the Construction Bottleneck with AI",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/our-series-d-in-cursor-pushing-the-frontier-of-ai-forward": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Series D in Cursor: Pushing the Frontier of AI Forward",
     "vc_firm": "Accel"
   },
@@ -1640,7 +1682,7 @@
   "https://www.accel.com/news/partnering-with-material-depot-building-design-first-indian-homes": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering With Material Depot: Building Design-First Indian Homes",
     "vc_firm": "Accel"
   },
@@ -1654,35 +1696,35 @@
   "https://www.accel.com/news/port-the-platform-for-engineerings-agentic-future": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "\u200dPort: The Platform For Engineering\u2019s Agentic Future",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/powering-the-agentic-economy-our-seed-investment-in-sapiom": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Powering the Agentic Economy: Our Seed Investment in Sapiom",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/securing-software-that-makes-its-own-choices-mint-security-s-series-a": {
     "content_hash": "1d1e645e01c406f9ea8d9dbcf469053ec6a59e35be027442a466adf5e6980098",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Securing Software That Makes Its Own Choices: Mint Security\u2019s Series A",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/servicenow-veza-identity-securitys-next-chapter": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "ServiceNow + Veza: Identity Security\u2019s Next Chapter",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/spacex-cursor-it-is-so-so-early": {
     "content_hash": "29c03c6ff7a33509f0c46ed022cd40d411dfeeef42f256d64c9fad2997460802",
     "first_seen": "2026-08-16T13:30:35.758724",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "SpaceX + Cursor: It is so, so early",
     "vc_firm": "Accel"
   },
@@ -1703,7 +1745,7 @@
   "https://www.accel.com/news/tackling-industrial-ai-s-last-mile-problem-our-investment-in-arrakis": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Tackling Industrial AI\u2019s Last Mile Problem: Our Investment in Arrakis",
     "vc_firm": "Accel"
   },
@@ -1717,280 +1759,287 @@
   "https://www.accel.com/news/the-device-that-remembers-so-you-don-t-have-to-our-investment-in-pocket": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Device That Remembers So You Don\u2019t Have To: Our Investment in Pocket",
+    "vc_firm": "Accel"
+  },
+  "https://www.accel.com/news/travelplus-s-ipo-refusing-to-quit": {
+    "content_hash": "d64fe1f5fffef2e130bd6e16db471fa97c0d8ef8c522325eb129bf4ef000e654",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "TravelPlus\u2019s IPO: Refusing to Quit",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/unlocking-the-usd4-trillion-problem-continuing-our-partnership-with-openfx": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Unlocking the $4 trillion problem: continuing our partnership with OpenFX",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/usd1-trilliom-of-ai-and-cloud-spend-will-need-to-be-optimised-our-investment-in-pointfive": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "$1 Trillion of AI and Cloud Spend will Need to be Optimized: Our Investment in PointFive",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/welcome-viktor-the-ai-coworker-for-the-modern-workplace": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Welcome, Viktor: The AI Coworker for the Modern Workplace",
     "vc_firm": "Accel"
   },
   "https://www.accel.com/news/zetwerk-s-ipo-building-india-s-universal-factory": {
     "content_hash": "83c80bdafc58166e7a1a23715946f7a46e811ebc1d8d24eceeb9940106eb8ee5",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Zetwerk's IPO: Building India\u2019s Universal Factory",
     "vc_firm": "Accel"
   },
   "https://www.antler.co/press-releases/2024-aenteulreo-inobeisyeon-poreom---jeonsegye-cogituja-jeonmungadeuli-seoule-moinda-antler-innovation-forum": {
     "content_hash": "f822a3fe5b19cb10e168deb613b091fd2b93def2d89d9bc9bf071d2246ad6d43",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "2024 \uc564\ud2c0\ub7ec \uc774\ub178\ubca0\uc774\uc158 \ud3ec\ub7fc - \uc804\uc138\uacc4 \ucd08\uae30\ud22c\uc790 \uc804\ubb38\uac00\ub4e4\uc774 \uc11c\uc6b8\uc5d0 \ubaa8\uc778\ub2e4 / Antler Innovation Forum",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/aaron-gershenberg-joins-antler-board": {
     "content_hash": "cf054a65bf478ea7c93ee232a9fa347b65d263f450ac9b4a2641276c0733febc",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Aaron Gershenberg joins Antler Board",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/agentio-raises-40m-series-b-to-scale-ai-native-platform-for-creator-led-advertising": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Agentio Raises $40M Series B to Scale AI-Native Platform for Creator-Led Advertising",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/airalo": {
     "content_hash": "656bd6d1c935b05869f9f422482e0b5ae0e2533b022bb433f74760515c1231e3",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AIRALO BECOMES THE FIRST ESIM UNICORN WITH AN INVESTMENT ROUND OF $220M",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/annual-report-2022-a-window-into-progress": {
     "content_hash": "3989cb5855347ccf45ead2e2122c678884ef58594f10d2b996cc7d94bf74b306",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "ANTLER\u2019S FIRST GLOBAL REPORT REVEALS BREADTH AND STRENGTH OF PORTFOLIO",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-appoints-hiro-kiga-as-partner-to-drive-early-stage-tech-investment-in-southeast-asia-and-japan": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Appoints Hiro Kiga as Partner to Drive Early-Stage Tech Investment in Southeast Asia and Japan",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-bolsters-global-leadership-with-appointment-of-graeme-mather-as-global-partner": {
     "content_hash": "376445914f8c16509922956e32ead61122ef4063746611e350a5ed026edfb8e6",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Bolsters Global Leadership with Appointment of Graeme Mather as Global Partner",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-bolsters-its-board-as-wework-veteran-ole-ruch-joins-its-ranks": {
     "content_hash": "9b4dcc82b6a347acae35f75d3d70fc785a2b47701290e9b33b504533d3d2e0af",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler bolsters its board as WeWork veteran Ole Ruch joins its ranks",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-closed-its-second-nordic-fund-at-100-million-tripling-its-previous-fund-size": {
     "content_hash": "0dc1c1a67a0489a6d2d40a1e36be80e64c9edb5fa2ca39557a16bcbfb428b730",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler closed its second Nordic Fund at $100 M USD, tripling its previous fund size",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-closes-72m-sea-fund-ii-to-double-down-on-southeast-asian-startups-from-day-zero-to-growth-stage": {
     "content_hash": "3247e6e364376e12b778938b35bed932adfa351fe7569a0cd7b1eaa049781975",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler closes $72M SEA Fund II to double down on Southeast Asian startups from \"Day Zero\" to growth stage",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-closes-second-australian-fund-oversubscribed-at-77m": {
     "content_hash": "9ea103c120a1c2a44e6970dc04bfe24eb2c3f4f5d3e87045ec2d7d4242751aaa",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler closes second Australian Fund, oversubscribed at $77M",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-doubles-down-on-ai-with-us-7-4m-in-early-stage-funding-across-southeast-asia": {
     "content_hash": "f41270230b228a8c2217f07ecbc2e660df97a98a820ad8f197f953156832cceb",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler doubles down on AI with US$7.4M in early-stage funding across Southeast Asia",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-doubles-down-on-hifi-in-its-usd-37m-series-a": {
     "content_hash": "d7e4cf373db0b270e73d12250e7ac5454b3df7bc96a5383ddf525f788ca20799",
     "first_seen": "2026-09-27T17:31:13.106426",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler doubles down on HIFI in its $37M Series A",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-doubles-investment-for-continental-europes-best-tech-founders": {
     "content_hash": "c8f93f780bcba83b7e5fe50edd5dff9f6c4119adf7fd65551d0b8253089e4508",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "ANTLER DOUBLES INVESTMENT FOR CONTINENTAL EUROPE\u2019S BEST TECH FOUNDERS",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-elevate-backs-micro1-the-ai-platform-for-human-intelligence-in-its-usd-35-million-series-a-led-by-01a": {
     "content_hash": "585869aae382a868765dbd8b7937219d1e122f879c46b9784c0a5e153b2fae31",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler backs micro1, the AI platform for human intelligence, in its USD $35 million Series A led by 01A",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-expands-to-brisbane-partners-with-qic-to-fuel-entrepreneurship-in-queensland": {
     "content_hash": "c45786fe9579ba923951bd7874868e2687267af6d01c7893b699ba700c5e099e",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler expands to Brisbane, partners with QIC to fuel entrepreneurship in Queensland",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-india-approaches-final-close-of-maiden-inr-600-crores-usd-75-million-pre-seed-fund": {
     "content_hash": "a3c86ff04005624b0ddfa175dc23b0b37533516dd562f54243e5244bbccd0c28",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler India approaches final close of maiden INR 600 crores/ ~USD 75 million pre-seed fund",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-launches-criticality---65m-fund-to-back-transformative-technologies": {
     "content_hash": "7bd3e22ac7fcff29936166b48d443fdef6117ce1e4ed35ba7ae7b538a66f6834",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Launches Criticality: $65M Fund to Back Transformative Technologies",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-leads-5-1m-pre-seed-funding-for-37-startups-in-sea-targets-investments-in-verticalized-ai-and-industry-4-0": {
     "content_hash": "0081171857354ec304ad203e2b2fe7503fc29d6a3140dd87ca35e083ac0cc6a1",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Leads $5.1M Pre-Seed Funding for 37 Startups in SEA; Targets Investments in Verticalized AI and Industry 4.0",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-leads-5-1m-pre-seed-funding-for-37-startups-in-south-east-asia--targets-investments-in-verticalized-ai-and-industry-4-0": {
     "content_hash": "954e669517e21b1fb748bb86d1ce8e1a5ea3efb047ed38575a52b9092dfc640f",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Leads $5.1M Pre-Seed Funding for 37 Startups in South East Asia\u2014Targets Investments in Verticalized AI and Industry 4.0",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-portfolio-company-lovable-raises-400m-series-c-at-13-3b-valuation": {
     "content_hash": "c4986b8f5309421a576f150c255ae870a8d547161f2e5e42766473fc181b3661",
     "first_seen": "2026-08-16T13:30:35.758724",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler portfolio company Lovable raises $400M Series C at $13.3B valuation",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-raises-additional-510-million-within-the-last-12-months-to-support-founders-from-inception-to-scale": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Raises additional $510 Million within the Last 12 Months to Support Founders from Inception to Scale",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-recruits-former-chairman-of-goldman-sachs-asset-management-sheila-patel-to-board": {
     "content_hash": "83412805dc4839166b7ee4a1e7971df07add34cbb1e257385a1aa0bc02bb4fc4",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler recruits former Chairman of Goldman Sachs Asset Management, Sheila Patel, to board",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-significantly-increases-investment-for-uks-best-tech-founders": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler significantly increases investment for UK\u2019s best tech founders",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-strengthens-global-leadership-team-with-two-appointments": {
     "content_hash": "52ea3b44db3d700f2770a997f8bc49298bb6ca937131a528d9d76ffadf15cdb2",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler strengthens Global leadership team with two appointments",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/antler-unveils-2025-disrupt-portfolio-fourteen-startups-building-ai-that-actually-works": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Unveils 2025 Disrupt Portfolio: Fourteen Startups Building AI That Actually Works",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/asahi-group-launches-global-sustainability-initiative-the-challenge-calls-for-startups-and-scaleups-to-drive-net-zero-innovations": {
     "content_hash": "33a7f25cdb88c0887680d9cbb830e069b7d19d108e2f985748a89dc3d50599aa",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Asahi Group Launches Global Sustainability Initiative: The Challenge Calls for Startups and Scaleups to Drive Net-Zero Innovations",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/bootloader-studio-emerges-from-stealth-with-5m-in-seed-funding": {
     "content_hash": "ebe3be90baabf167968cd3b4235a27fdf1db1ae7ef66137a22c1ed5c224d464f",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Bootloader Studio Emerges from Stealth with $5M in Seed Funding",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/coaxial-commits-up-to-aud-30-million-to-back-australias-women-founders-becoming-a-cornerstone-investor-in-antlers-fund-iii": {
     "content_hash": "cbb7f4279acf6ecd62d1bc20b2bd22d37e35ba4494b1d61b8c720a78633eac04",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Coaxial commits up to AUD $30 million to back Australia\u2019s women founders, becoming a cornerstone investor in Antler\u2019s Fund III",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/doorstep-ai-raises-8m-seed-to-solve-last-mile-fraud-boost-efficiency": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Doorstep.ai raises USD 8M seed to solve last-mile fraud & boost efficiency",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/dream-raises-usd-260-million-series-c-to-build-sovereign-ai-for-governments-with-antler-joining-as-investor": {
     "content_hash": "abd3ebdbafe277c8b8879a8ade3a28d6238d72194eecd06c2c3582fe99848621",
     "first_seen": "2026-09-27T17:31:13.106426",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Dream raises USD $260 million Series C to build sovereign AI for governments, with Antler joining as investor",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/dubai-founders-hq-and-antler-launch-entrepreneur-academy-to-help-aspiring-entrepreneurs-turn-ideas-into-businesses": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Dubai Founders HQ and Antler launch Entrepreneur Academy to help aspiring entrepreneurs turn ideas into businesses",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/europe-has-never-produced-a-tech-giant-because-it-lacks-technical-founders-report-finds": {
     "content_hash": "8cd1bf4e4429f30c0c837621fa3af56d911e1c78e8657a53ced74a9a238e4c13",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Europe has never produced a tech giant because it lacks \u2018technical\u2019 founders, report finds",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/fact-sheet": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fact Sheet about Antler",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/fact-sheet-antler-ai-summit-2025-in-singapore": {
     "content_hash": "3cbc1672e5df9c6a92f13057f7b0a95d4478c2cd280e6e8090a8ad54feef1f73",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler AI Summit 2025 in Singapore",
     "vc_firm": "Antler"
   },
@@ -2004,196 +2053,196 @@
   "https://www.antler.co/press-releases/fact-sheet-antler-nordics-investeringsvillkor": {
     "content_hash": "db36826273cf57df082a2795c1b9af42c102653714eb10fca0aef7d2f75f36d7",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fact Sheet: Antler Nordics investeringsvillkor",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/fact-sheet-nordic-investment-terms": {
     "content_hash": "46460994c7f2fad2fb5a105279d4a4c21f6e06722396b6dab7c44c3077a3fe45",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fact Sheet: Nordic Investment Terms",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/former-chief-revenue-officer-of-facebook-david-fischer-joins-the-board-of-antler": {
     "content_hash": "7b1ffb9288b0e0ecbaff8543b0aec3f9e64aa4cce5eccc74062c558f6b71bdd0",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Former Chief Revenue Officer of Facebook David Fischer joins the board of Antler",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/former-goldman-sachs-apac-ceo-ken-hitchner-joins-antler-global-advisory-board": {
     "content_hash": "28bb553b17b6862b0a28090a9304b48e24498edbd0abeb64cecda7ad89aa4fba",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Former Goldman Sachs APAC CEO Ken Hitchner joins Antler Global Advisory Board",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/former-y-combinator-partner-aaron-k-harris-joins-the-antler-advisory-board": {
     "content_hash": "a44d013c729c63de54c33c1468463f239848717c9ccba98be3f6a4a2b977573d",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Former Y Combinator Partner Aaron K Harris joins the Antler Advisory Board",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/global-call-for-startups-2025-announcing-the-winners-driving-food-system-transformation": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Global Call for Startups 2025: Announcing the Winners Driving Food System Transformation",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/global-call-for-startups-an-eat-initiative-to-scale-sustainable-food-innovation": {
     "content_hash": "1e6a3e3d42bc42fee5a5b8887550f2b520cef06079c6a098a72507acbf98930c",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Global Call for Startups: An EAT Initiative to Scale Sustainable Food Innovation",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/japan-inception-residency-terms": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Antler Commits to Higher Initial Investment for Japan Entering 2026",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/loman-ai-raises-3-5-million-to-transform-restaurant-operations-with-voice-ai": {
     "content_hash": "a200f8ca7594d4dca435641da108394294799c76f81dc26e4ccdc12fcee25d23",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Loman AI Raises $3.5 Million to Transform Restaurant Operations with Voice AI",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/london-baillie-giffords-james-anderson-joins-the-antler-advisory-board": {
     "content_hash": "540380e9fae8f1f2af70dead2d6525ef974e22b62db8df606cdb347a0793ab6b",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Baillie Gifford\u2019s James Anderson joins the Antler advisory board",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/namma-yatri-raises-11-million-to-revolutionize-mobility-and-build-seamless-public-transportation": {
     "content_hash": "4018aab2f9752acf08a2df3f41a94fa7d0b6b12c198286c5fecb0e1a2c9f63f3",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Namma Yatri Raises $11 Million to Revolutionize Mobility and Build Seamless Public Transportation",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/nancy-zimmerman-co-founder-and-managing-partner-of-bracebridge-capital-joins-antler-advisory-board": {
     "content_hash": "ed6bf815b86acf3f79fce72ff93aa7b891c073ecf781a37f9fcf7823f6c367ac",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Nancy Zimerman, co-founder and managing partner of Bracebridge Capital, joins the board of Antler",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/northzone-co-founder-karl-christian-agerup-joins-antler-as-global-partner": {
     "content_hash": "912394dff51036fa13b23523541997c89df9c722e359f9247b02796c7170cc95",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Northzone co-founder Karl-Christian Agerup joins Antler as Global Partner",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/nvelop-secures-eu1-2-million-seed-round-to-revolutionize-enterprise-procurement-with-agentic-ai": {
     "content_hash": "57289f1bf37f1361952ccf4951a5f94d66960afac4b4c5426fd0be7efd10d58f",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Nvelop Secures \u20ac1.2 Million Seed Round to Revolutionize Enterprise Procurement with Agentic AI",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/phoenix-groups-with-profits-funds-take-gp-equity-stake-in-global-early-stage-investor-antler": {
     "content_hash": "a13ab9cead5a704778bfea8a53eb932daf9ab4ba7c973116fc4e1fa8f071fabd",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Phoenix Group\u2019s With-Profits Funds take GP Equity Stake in Global Early-Stage Investor Antler",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/pixverse-joins-the-ranks-of-global-ai-unicorns-with-asias-largest-funding-round-in-ai-video-generation": {
     "content_hash": "eac06e49e968b16a80e2797f601b1dba847b4968fbc20512d5db18c72eb0c26b",
     "first_seen": "2026-09-27T17:31:13.106426",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "PixVerse Joins the Ranks of Global AI Unicorns with Asia's Largest Funding Round in AI Video Generation",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/prometeo-secures-13m-series-a-funding-to-expand-fintech-solutions-in-latin-america": {
     "content_hash": "70c7bc659a37839b89ebb3dd47c095f3ae345bc28ee6d01095ac141e7ac0acc9",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Prometeo Secures $13M Series A Funding to Expand Fintech Solutions in Latin America",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/qmills-algorithm-designed-for-near-term-quantum-computers-is-on-the-path-to-solve-a-real-world-problem-like-never-before": {
     "content_hash": "b98c5f31fd5d10f410c176ae403d532dd83d9c2e7fd3882f9ce5acb9cd6df30c",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "QMill\u2019s algorithm designed for near-term quantum computers is on the path to solve a real-world problem like never before",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/sweatpals-secures-12m-in-seed-funding-from-patron-a16z-speedrun-and-hartbeat-ventures-to-redefine-connection-through-fitness": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Sweatpals Secures $12M in Seed Funding from Patron, a16z speedrun, and HartBeat Ventures to Redefine Connection Through Fitness",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/teton-ai-raises-20-million-to-reinvent-elderly-care": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Teton.ai Raises $20 Million to Reinvent Elderly Care",
     "vc_firm": "Antler"
   },
   "https://www.antler.co/press-releases/wrtn-technologies-secures-83-billion-krw-in-additional-investment-completing-series-b-round-at-108-billion-krw": {
     "content_hash": "f73c8be0595950b2e4b3aff503a93a7428502f8ab401e6bd6983951131ccf666",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Wrtn Technologies Secures 83 Billion KRW in Additional Investment, Completing Series B Round at 108 Billion KRW",
     "vc_firm": "Antler"
   },
   "https://www.battery.com/blog/2026-predictions-from-the-battery-team": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "2026 Predictions from the Battery Team",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/agent-skills-are-the-new-sdk-and-you-should-be-building-one": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Agent Skills Are the New SDK (And You Should Be Building One)",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/ai-infrastructure-the-new-industrial-stack": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI Infrastructure: The New Industrial Stack",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/ai-isnt-replacing-humans-but-it-is-changing-our-jobs-a-lot": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI Isn\u2019t Replacing Humans, but It Is Changing Our Jobs a Lot",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/attacking-the-ai-opportunity-our-way-battery-ventures-xv": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Attacking the AI Opportunity, Our Way: Battery Ventures XV",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/auditboard-now-optro-a-saas-risk-and-compliance-platform": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AuditBoard (now Optro), a SaaS risk-and-compliance platform",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/battery-ventures-acquires-majority-stake-in-germanys-sustainability-at-work-group-lays-foundation-for-continued-growth": {
     "content_hash": "e1c8e4387065ee10b52c8b1d3bc9a364cb02a9f57e2fce7908116ff28c0f573a",
     "first_seen": "2026-09-13T16:50:43.937878",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Battery Ventures Acquires Majority Stake in Germany\u2019s Sustainability at Work Group, Lays Foundation for Continued Growth",
     "vc_firm": "Battery Ventures"
   },
@@ -2207,14 +2256,14 @@
   "https://www.battery.com/blog/beyond-seo-the-state-of-aeo-according-to-vendors-agencies-and-marketers": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Beyond SEO: The State of AEO, According to Vendors, Agencies, and Marketers",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/building-enduring-companies-in-the-ai-era-with-battery-gps-marcus-ryu-and-dharmesh-thakker": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building Enduring Companies in the AI Era with Battery GPs Marcus Ryu and Dharmesh Thakker",
     "vc_firm": "Battery Ventures"
   },
@@ -2228,203 +2277,203 @@
   "https://www.battery.com/blog/declining-win-rate-heres-where-to-look": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Declining Win Rate \u2014 Here\u2019s Where to Look",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/defying-gravity-the-system-of-record-in-the-age-of-ai": {
     "content_hash": "1c2879fb22963e6534d7bbbebfd2895a959bff47e098462787a80e93498d89b9",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Defying Gravity: The System of Record in the Age of AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/equity-refresh-grants-a-primer-for-series-a-founders": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Equity-Refresh Grants: A Primer for Series A Founders",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/fighting-the-next-generation-of-deepfakes-and-impersonation-fraud-why-we-invested-in-imper-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fighting the Next Generation of Deepfakes and Impersonation Fraud: Why We Invested in imper.ai",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/first-coding-next-finance-ai-adoption-comes-to-the-cfo-suite": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "First coding, next finance? AI adoption comes to the CFO suite",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/from-building-mongodb-to-backing-the-future-of-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From Building MongoDB to Backing the Future of AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/from-dirt-to-tokens-how-ai-is-collapsing-the-walls-between-apps-and-infrastructure": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From Dirt to Tokens: How AI is Collapsing the Walls Between Apps and Infrastructure",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/from-sales-enablement-to-revenue-acceleration-why-were-backing-letter-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From Sales Enablement to Revenue Acceleration: Why We\u2019re Backing Letter AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/from-the-inbound-funnel-to-the-ai-funnel": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From the Inbound Funnel to the AI Funnel",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/genlogs-a-new-ai-powered-source-of-truth-for-freight": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "GenLogs: A New, AI-Powered Source of Truth for Freight",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/hardware-enabled-software-and-the-next-generation-of-vertical-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Hardware-Enabled Software and the Next Generation of Vertical AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/hiring-in-the-age-of-ai-what-talent-teams-should-know-for-2026": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Hiring in the Age of AI: What Talent Teams Should Know for 2026",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/hop-the-pond-ai-edition": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Hop the Pond: AI Edition",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/how-agentic-coding-is-reshaping-the-software-development-lifecycle": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Agentic Coding Is Reshaping the Software Development Lifecycle",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/how-ai-is-turning-erp-incumbency-from-an-asset-to-a-liability": {
     "content_hash": "0cc962591ea701a0e408831df8bcab1293fc2b3a1d7d7af389e6e6dee8a8577a",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How AI is Turning ERP Incumbency from an Asset to a Liability",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/how-letter-ai-is-solving-sales-enablements-oldest-problem-the-founder-formula": {
     "content_hash": "ee1835f075451119d9583683b03827cdb38743c82718e644dac9a8712a930cee",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Letter AI is Solving Sales Enablement\u2019s Oldest Problem | The Founder Formula",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/how-reliability-won-is-building-a-global-asset-reliability-platform": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Reliability Won Is Building a Global Asset-Reliability Platform",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/intentional-breakage-shane-evans-on-re-engineering-revenue-in-the-age-of-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Intentional Breakage: Shane Evans on Re-Engineering Revenue in the Age of AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/israel-the-land-of-milk-honey-and-serial-entrepreneurs": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Israel: The Land of Milk, Honey, and Serial Entrepreneurs",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/know-your-candidate-and-other-talent-truisms-in-the-ai-era": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "\u201cKnow-Your-Candidate\u201d and Other Talent Truisms in the AI Era",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/making-government-procurement-cutting-edge-our-additional-investment-in-procurement-sciences": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Making Government Procurement Cutting-Edge: Our Additional Investment in Procurement Sciences",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/maybern-the-performance-book-of-record-for-fund-accounting": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Maybern: The Performance Book of Record for Fund Accounting",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/measuring-ai-roi-the-next-big-conundrum-for-enterprises": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Measuring AI ROI: The Next Big Conundrum for Enterprises",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/our-investment-in-1mind-the-future-of-gtm-superhumans": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in 1mind: The Future of GTM Superhumans",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/our-investment-in-triomics": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our Investment in Triomics",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/reliability-won-expands-its-asset-reliability-platform-with-ivc-technologies": {
     "content_hash": "4b1cf86887afc164a7b58c5f7112229ba681847348c718e019a2547bd54220ed",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Reliability Won Expands Its Asset-Reliability Platform With IVC Technologies",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/restricted-stock-units-rsus-when-and-why-to-make-the-switch": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Restricted Stock Units (RSUs): When and Why to Make the Switch",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/saas-marketers-cant-control-f-their-way-to-ai-leadership": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "SaaS Marketers Can\u2019t Control-F Their Way to AI Leadership",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/servicetitan-the-operating-system-that-powers-the-trades-2": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "ServiceTitan, the Operating System that Powers the Trades",
     "vc_firm": "Battery Ventures"
   },
@@ -2438,42 +2487,42 @@
   "https://www.battery.com/blog/state-of-ai-2025": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "It\u2019s Here: The AI Supercycle Has Arrived, With Profound Market Impacts and Important New Lessons for AI Founders \u2013 and We Are Just Getting Started",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/survey-says-agentic-ai-penetrates-the-enterprise-but-some-roi-questions-remain": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Survey Says: Agentic AI Penetrates the Enterprise, but Some ROI Questions Remain",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/survey-says-enterprises-shift-from-ai-pilots-to-production-and-agentic-systems-surge-ahead": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Survey says: Enterprises shift from AI pilots to production\u2014and agentic systems surge ahead",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/the-75-year-old-payroll-problem-and-our-investment-in-warp": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The 75-Year-Old Payroll Problem\u2014And Our Investment in Warp",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/the-ai-era-hasnt-changed-cmo-kpis-yet": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The AI Era Hasn\u2019t Changed CMO KPIs (Yet)",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/the-ai-forward-gtm-tech-stack": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The AI-Forward GTM Tech Stack",
     "vc_firm": "Battery Ventures"
   },
@@ -2487,7 +2536,7 @@
   "https://www.battery.com/blog/the-cros-playbook-for-ai-roi-in-gtm": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The CRO\u2019s Playbook for AI ROI in GTM",
     "vc_firm": "Battery Ventures"
   },
@@ -2501,21 +2550,21 @@
   "https://www.battery.com/blog/the-role-of-a-product-manager-in-the-age-of-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Role of a Product Manager in the Age of AI",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/what-is-the-role-of-memory-in-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "What is the role of memory in AI?",
     "vc_firm": "Battery Ventures"
   },
   "https://www.battery.com/blog/where-ai-gets-physical-robotics-edge-devices-and-smart-sensors-and-why-the-next-wave-may-come-more-quickly-than-you-think": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Where AI Gets Physical: Robotics, Edge Devices, and Smart Sensors \u2013 And Why the Next Wave May Come More Quickly Than You Think",
     "vc_firm": "Battery Ventures"
   },
@@ -4076,21 +4125,21 @@
   "https://www.generalcatalyst.com/stories/accelerating-access-to-medicine-with-forus": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Accelerating Access To Medicine With Forus",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/accounting-cant-be-one-shotted": {
     "content_hash": "7f550ae6898f272f9f12516c951675c6de8a5fc50942fd8f93181eaed24c6480",
     "first_seen": "2026-11-08T18:13:37.143275",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Accounting Cant Be One Shotted",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/ai-infra-obsessed-with-the-developer-experience": {
     "content_hash": "70d2a648be6cc1a9eb2cd3699c3487384550ef0a3623152b6818c13217c5177b",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Ai Infra Obsessed With The Developer Experience",
     "vc_firm": "General Catalyst"
   },
@@ -4111,7 +4160,7 @@
   "https://www.generalcatalyst.com/stories/bringing-code-gen-agents-to-the-rest-of-the-enterprise": {
     "content_hash": "66c317c668008ba082464d17fd6be456886128d44f345f932971fbf41662f535",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Bringing Code Gen Agents To The Rest Of The Enterprise",
     "vc_firm": "General Catalyst"
   },
@@ -4125,14 +4174,14 @@
   "https://www.generalcatalyst.com/stories/building-europes-hypersonic-deterrent": {
     "content_hash": "9f80f70824035949dbe81d793f2bf42f11e342a27d7e4a43b03b7f0ddce18c6d",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building Europes Hypersonic Deterrent",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/building-the-future-of-quantum": {
     "content_hash": "4ab4d1c0ad0a8a992f0238259db5a1d16bc273a6478718bfc59083de30c3153d",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building The Future Of Quantum",
     "vc_firm": "General Catalyst"
   },
@@ -4146,14 +4195,14 @@
   "https://www.generalcatalyst.com/stories/defending-the-cloud": {
     "content_hash": "3d32b5efb49c9ad8cbe7757c537c1590e6a94b0a37b267402d68dae849eea936",
     "first_seen": "2026-08-30T17:12:46.754564",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Defending The Cloud",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/delightful-software-for-legal-professionals": {
     "content_hash": "3b3e492c7bbe2cefcada21b72eb58ee77613a2256f71ee2178fe808cda9b7f59",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Delightful Software For Legal Professionals",
     "vc_firm": "General Catalyst"
   },
@@ -4188,7 +4237,7 @@
   "https://www.generalcatalyst.com/stories/i-want-to-ride-my-bike-on-the-moon": {
     "content_hash": "6605f746daeefdd560992b3c398a8727e810b6c16bb0ce962dd465e863f845e4",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "I Want To Ride My Bike On The Moon",
     "vc_firm": "General Catalyst"
   },
@@ -4202,14 +4251,14 @@
   "https://www.generalcatalyst.com/stories/manufacturing-outliers-long-lake": {
     "content_hash": "9c66f2bff93f80adab8a3b5edaad4691cff176ef9ba45837e633881983f08d8e",
     "first_seen": "2026-10-04T17:18:25.837004",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Manufacturing Outliers Long Lake",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/moving-first-in-an-era-of-low-trust": {
     "content_hash": "c539867e7289534b31f5dcf5394ad4f243713cad1b1607d9762c6aa4a1253c76",
     "first_seen": "2026-11-15T19:15:03.083311",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Moving First In An Era Of Low Trust",
     "vc_firm": "General Catalyst"
   },
@@ -4265,7 +4314,7 @@
   "https://www.generalcatalyst.com/stories/own-your-ai-experience": {
     "content_hash": "e4d92071141219b4549821b397b8e8fabd7e93a42497b61273e97bbe66dc09f1",
     "first_seen": "2026-08-16T13:30:35.758724",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Own Your Ai Experience",
     "vc_firm": "General Catalyst"
   },
@@ -4279,14 +4328,14 @@
   "https://www.generalcatalyst.com/stories/rethinking-venture-in-an-era-of-concentration": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Rethinking Venture In An Era Of Concentration",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/saving-lives-is-a-coordination-problem": {
     "content_hash": "8d85161b7c37b3ae1bcb7bb06a45859ed70498d3ac50d6c2cd54acf20b8c21d6",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Saving Lives Is A Coordination Problem",
     "vc_firm": "General Catalyst"
   },
@@ -4321,84 +4370,84 @@
   "https://www.generalcatalyst.com/stories/space-an-opening": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Space An Opening",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/space-an-opening-copy": {
     "content_hash": "13979a0fcb141cbed07d3fbf92f42e91143c50149cb19af0d47d13184bd4fc54",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Space An Opening Copy",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-ai-transformation-company-for-latin-america": {
     "content_hash": "25d25a5ea4ad8e73f08c33bbdd2430c84a5436773ab35bafe2a93e1ce48eef43",
     "first_seen": "2026-08-30T17:12:46.754564",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Ai Transformation Company For Latin America",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-case-for-accelerating-clinical-drug-trials-in-the-united-states": {
     "content_hash": "d1c841a019f7d2e2d93c9a652d12921033fba18a12dc346730475795eb838bfd",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Case For Accelerating Clinical Drug Trials In The United States",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-consumerization-of-healthcare": {
     "content_hash": "6805073d1df61fa9373d7b67cc7849a9d4f91b2c8c0606c7fab000e84d482d45",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Consumerization Of Healthcare",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-data-that-makes-frontier-models-smarter": {
     "content_hash": "f9419e42424c18bbeaa7a1113c450f1fde41a575fd0698fa6d60c8b1763f50e4",
     "first_seen": "2026-10-04T17:18:25.837004",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Data That Makes Frontier Models Smarter",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-decade-space-stops-being-hard": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Decade Space Stops Being Hard",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-financialization-opportunity-in-compute": {
     "content_hash": "bd71eeafc1d121d859b7bdd83ac1063ffc37d53d27e437c59683b50cbe25d79a",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Financialization Opportunity In Compute",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-limitations-of-simulation-in-space": {
     "content_hash": "3395f07af6ca892dcf4e69077684b2a26c57784967dd7685b6dbb9efe69b5dd1",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Limitations Of Simulation In Space",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/the-robotics-company-creating-safer-jobs": {
     "content_hash": "294a1ce7615b0fbfea937baa08af04d1fca750d3112d74f3bf908703e12871c9",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Robotics Company Creating Safer Jobs",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/when-orbit-becomes-infrastructure": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "When Orbit Becomes Infrastructure",
     "vc_firm": "General Catalyst"
   },
   "https://www.generalcatalyst.com/stories/your-agent-has-mail": {
     "content_hash": "0c9202d8948750eb66a5e49240a21f5ab644a821f37d04bf1378f60bfbc6fc36",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Your Agent Has Mail",
     "vc_firm": "General Catalyst"
   },
@@ -4433,7 +4482,7 @@
   "https://www.indexventures.com/perspectives/151": {
     "content_hash": null,
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "151",
     "vc_firm": "Index Ventures"
   },
@@ -4444,31 +4493,38 @@
     "title": "30 Years In. Perfecting Our Craft. by Index Ventures This link opens the post, \"30 Years In. Perfecting Our Craft.\"",
     "vc_firm": "Index Ventures"
   },
+  "https://www.indexventures.com/perspectives/a-portrait-of-the-artist-joon-sung-park-and-the-making-of-simile": {
+    "content_hash": "19c3781f02dcbe0afd3edd46376d29dea0bd31d9d16b47ed964e7a436cb70747",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "A Portrait Of The Artist Joon Sung Park And The Making Of Simile",
+    "vc_firm": "Index Ventures"
+  },
   "https://www.indexventures.com/perspectives/aaron-katzs-journey-from-salesforce-to-clickhouse": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Aaron Katzs Journey From Salesforce To Clickhouse",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/ai-that-owns-business-outcomes-our-investment-in-hone": {
     "content_hash": "417dbc8d306a7074ac54af8f6917c63520ab4ddd1a6ec2850d98924e98266f8c",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI That Owns Business Outcomes: Our Investment in Hone by Shardul Shah, Mark Xu This link opens the post, \"AI That Owns Business Outcomes: Our Investment in Hone\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/alta-fixing-the-pipes-behind-global-payments": {
     "content_hash": "bb8475f3ae15d9cb19cdb931d1ebdafad5e721eae2b045c6dcfb24e43285e2cb",
     "first_seen": "2026-11-15T19:15:03.083311",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Alta: Fixing the Pipes Behind Global Payments by Jan Hammer, Julia Andre This link opens the post, \"Alta: Fixing the Pipes Behind Global Payments\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/ando-building-the-interface-layer-for-human-and-agent-teams": {
     "content_hash": "85c93957f4a03d58127e9be6fd02b8721e1dde4328c232644bc23f0ce26f098e",
     "first_seen": "2026-09-27T17:31:13.106426",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Ando: Building the Interface Layer for Human and Agent Teams by Sofia Dolfe This link opens the post, \"Ando: Building the Interface Layer for Human and Agent Teams\"",
     "vc_firm": "Index Ventures"
   },
@@ -4489,35 +4545,35 @@
   "https://www.indexventures.com/perspectives/backing-mistral-from-first-check-to-europes-next-powerhouse": {
     "content_hash": "d54cbc99a021b66d2d9c8fbd50db375e5648ad6f1add179df4ed13e613ce29cd",
     "first_seen": "2026-09-13T16:50:43.937878",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Backing Mistral, From First Check to Europe\u2019s Next Powerhouse by Julia Andre This link opens the post, \"Backing Mistral, From First Check to Europe\u2019s Next Powerhouse\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/building-a-new-energy-model-for-europe-our-investment-in-nomos": {
     "content_hash": "6c798bcd8b8ac4313c1a5d7a588d98fa51ca1040075de4acd85187cd704e3368",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building A New Energy Model For Europe: Our Investment In Nomos by Bastian Hasslinger, Jan Hammer This link opens the post, \"Building A New Energy Model For Europe: Our Investment In Nomos\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora": {
     "content_hash": "981801691fdce3419b5b9b45a5b77e844a90a2c862fd871c2a7f300145970c6b",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Building the Infrastructure for the Agentic Web: Our Investment in Ora by Sahir Azam, Juriaan Duizendstraal This link opens the post, \"Building the Infrastructure for the Agentic Web: Our Investment in Ora\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/candid-with-index-dylan-field-and-danny-rimer": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Candid With Index Dylan Field And Danny Rimer",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/candid-with-index-in-conversation-with-fireworks-lin-qiao": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Candid With Index In Conversation With Fireworks Lin Qiao",
     "vc_firm": "Index Ventures"
   },
@@ -4531,28 +4587,28 @@
   "https://www.indexventures.com/perspectives/candid-with-index-in-conversation-with-wizs-assaf-rappaport": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Candid With Index In Conversation With Wizs Assaf Rappaport",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/catching-up-with-ben-spector-ceo-and-co-founder-of-flapping-airplanes": {
     "content_hash": "e533d9d1491dcbe68b4cf71b43e1170d681e4c556a8d414d8dd9a89b5de2c198",
     "first_seen": "2026-11-01T18:16:09.107967",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Catching Up With Ben Spector Ceo And Co Founder Of Flapping Airplanes",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/catching-up-with-vidya-peters-ceo-of-datasnipper": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Catching up with Vidya Peters, CEO of DataSnipper by Hannah Seal This link opens the post, \"Catching up with Vidya Peters, CEO of DataSnipper\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/celebrating-anthropics-ipo": {
     "content_hash": "92e6a42ad7ece774ee1e01a26659d60789c44347f8409dc147221a454201ba2a",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Celebrating Anthropic's IPO by Index Ventures This link opens the post, \"Celebrating Anthropic's IPO\"",
     "vc_firm": "Index Ventures"
   },
@@ -4573,7 +4629,7 @@
   "https://www.indexventures.com/perspectives/driven-how-chris-urmson-and-aurora-are-building-the-future-of-self-driving": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Driven How Chris Urmson And Aurora Are Building The Future Of Self Driving",
     "vc_firm": "Index Ventures"
   },
@@ -4587,7 +4643,7 @@
   "https://www.indexventures.com/perspectives/from-assistive-ai-to-authoritative-systems-how-wonderful-is-taking-enterprise-ai-out-of-pilot-mode": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From Assistive AI to Authoritative Systems: How Wonderful is taking Enterprise AI out of Pilot Mode This link opens the post, \"From Assistive AI to Authoritative Systems: How Wonderful is taking Enterprise AI out of Pilot Mode\"",
     "vc_firm": "Index Ventures"
   },
@@ -4608,35 +4664,42 @@
   "https://www.indexventures.com/perspectives/insights": {
     "content_hash": "beb3b46cf9e5094720f118b06d8b10ac231b8db770fa42d686dbefeb3408e526",
     "first_seen": "2026-08-16T13:30:35.758724",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Insights",
+    "vc_firm": "Index Ventures"
+  },
+  "https://www.indexventures.com/perspectives/investing-in-valkai-agent-systems-for-life-sciences": {
+    "content_hash": "f4fe09135a4516d0c4ba0c3df30d733c72f47d2c2f5ab7df61ef4c405f3310a0",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Investing in Valkai: Agent Systems for Life Sciences by Sofia Dolfe, Shardul Shah This link opens the post, \"Investing in Valkai: Agent Systems for Life Sciences\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/julie-bornsteins-mission-to-reinvent-shopping": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Julie Bornsteins Mission To Reinvent Shopping",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/making-quantum-computing-real-our-investment-in-oratomic": {
     "content_hash": "e0db7dd75761e59fe0faccdba0209427fb8fc818dfc2ff904dfe0a1e407d6f58",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Making Quantum Computing Real: Our Investment in Oratomic by Martin Mignot This link opens the post, \"Making Quantum Computing Real: Our Investment in Oratomic\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/meet-the-slush-20-under-20-the-next-generation-of-builders": {
     "content_hash": "8fe27a2d9ee338fd9d8a3e3cad4de8fe02dc9186ec2fc3919c6e3dac7a897c0c",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Meet the Slush 20 Under 20: The Next Generation of Builders This link opens the post, \"Meet the Slush 20 Under 20: The Next Generation of Builders\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/news": {
     "content_hash": "933e7ebc5f818e82c709c278b68321ac6c1c9ee46fb5f00531552449322feba9",
     "first_seen": "2026-08-16T13:30:35.758724",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "News",
     "vc_firm": "Index Ventures"
   },
@@ -4650,8 +4713,15 @@
   "https://www.indexventures.com/perspectives/our-secret-weapon-for-attracting-world-class-tech-talent-is-broken": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Our secret weapon for attracting world-class tech talent is broken by Hannah Seal This link opens the post, \"Our secret weapon for attracting world-class tech talent is broken\"",
+    "vc_firm": "Index Ventures"
+  },
+  "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media": {
+    "content_hash": "aae75c6b16605781872a3e05ef3c182d5495a45451a356ae43c11819c7f4df1b",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Perfect: Inventing Intelligent Media by Mark Xu This link opens the post, \"Perfect: Inventing Intelligent Media\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/power-couple-how-anine-and-nico-bing-created-a-global-fashion-phenomenon": {
@@ -4664,14 +4734,14 @@
   "https://www.indexventures.com/perspectives/proving-ai-in-the-real-world-our-investment-in-the-intelligence-company": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Proving AI in the Real World: Our Investment in Intelligence by Vlad Loktev, Eryk Dobrushkin This link opens the post, \"Proving AI in the Real World: Our Investment in Intelligence\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/radical-care-why-alans-co-founder-is-rewriting-the-rules-of-healthcare": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Radical Care Why Alans Co Founder Is Rewriting The Rules Of Healthcare",
     "vc_firm": "Index Ventures"
   },
@@ -4685,21 +4755,21 @@
   "https://www.indexventures.com/perspectives/room-with-a-view-how-linda-lian-and-common-room-are-shaping-the-future-of-go-to-market": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Room With A View How Linda Lian And Common Room Are Shaping The Future Of Go To Market",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/scale-ai-why-data-will-power-the-ai-revolution": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Scale Ai Why Data Will Power The Ai Revolution",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/scott-morton-revel": {
     "content_hash": "216a2eae41eb0dfd7198608e92dd6e60aabc594e3cea96061943c55dac13c577",
     "first_seen": "2026-09-06T15:59:52.544118",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Scott Morton Revel",
     "vc_firm": "Index Ventures"
   },
@@ -4713,28 +4783,28 @@
   "https://www.indexventures.com/perspectives/spiko-raises-90m-series-b-to-make-yield-universally-accessible": {
     "content_hash": "855ba33411c0bd6087285e77f4a499191bafe0cd4fce32f1f0fa360a52077bb0",
     "first_seen": "2026-10-11T17:54:38.418020",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Spiko Raises $90M Series B to Make Yield Universally Accessible by Index Ventures This link opens the post, \"Spiko Raises $90M Series B to Make Yield Universally Accessible\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/the-king-of-candy-how-riccardo-zacconi-and-king-conquered-mobile-gaming": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The King Of Candy How Riccardo Zacconi And King Conquered Mobile Gaming",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/toward-more-efficient-ai-leading-flapping-airplanes-1b-series-a": {
     "content_hash": "11be21ead5e11e1942d40a2ec76795ad2ac2c4dce1a621295f6eae0728a2e755",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Toward More Efficient AI: Leading Flapping Airplanes\u2019 $1B Series A by Mark Xu, Shardul Shah This link opens the post, \"Toward More Efficient AI: Leading Flapping Airplanes\u2019 $1B Series A\"",
     "vc_firm": "Index Ventures"
   },
   "https://www.indexventures.com/perspectives/trade-winds-the-rise-reckoning-and-reimagining-of-vlad-tenev": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Trade Winds The Rise Reckoning And Reimagining Of Vlad Tenev",
     "vc_firm": "Index Ventures"
   },
@@ -4762,21 +4832,21 @@
   "https://www.kleinerperkins.com/perspectives/ajay-natarajan-and-eugene-shao-on-building-roadrunner-and-starting-again-from-zero": {
     "content_hash": "63b519fd4fbe8a852806d694d1725f4e0d027ed8de89e4c04c55be3fe0144a76",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Ajay Natarajan and Eugene Shao on Building Roadrunner and Starting Again from Zero",
     "vc_firm": "Kleiner Perkins"
   },
   "https://www.kleinerperkins.com/perspectives/alif-semiconductor-is-joining-analog-devices": {
     "content_hash": "ab2b6afe9cc1d9f63262a9f5141090f887addfe0c7d9699b8c7585d41f899011",
     "first_seen": "2026-09-13T16:50:43.937878",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Alif Semiconductor is joining Analog Devices",
     "vc_firm": "Kleiner Perkins"
   },
   "https://www.kleinerperkins.com/perspectives/applied-computes-next-chapter-with-palo-alto-networks": {
     "content_hash": "14ec33e89b51577d18b5bd39120be3c9a5cabcefd876658a02bf2f8299588ae8",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Applied Compute\u2019s Next Chapter with Palo Alto Networks",
     "vc_firm": "Kleiner Perkins"
   },
@@ -4794,6 +4864,20 @@
     "title": "CuspAI: A Search Engine for Materials That Don\u2019t Exist Yet",
     "vc_firm": "Kleiner Perkins"
   },
+  "https://www.kleinerperkins.com/perspectives/ep-6-inside-anthropics-200-person-platform-team-katelyn-lesse-and-angela-jiang": {
+    "content_hash": "3ee25693ac89bf24cacbceb5935b4ed2abbe35137811c4bbde690c3bfe6af979",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "EP 6 | Inside Anthropic\u2019s 200-Person Platform Team | Katelyn Lesse and Angela Jiang",
+    "vc_firm": "Kleiner Perkins"
+  },
+  "https://www.kleinerperkins.com/perspectives/ep-7-the-new-rules-of-building-hardware-in-the-age-of-physical-ai-insights-from-rivians-leaders": {
+    "content_hash": "4302ed32c4a21c08b0e17916b25c9261b389878ebb982a784280d440f3c03106",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "EP 7 | The New Rules of Building Hardware in the Age of Physical AI | Insights from Rivian\u2019s Leaders",
+    "vc_firm": "Kleiner Perkins"
+  },
   "https://www.kleinerperkins.com/perspectives/etched": {
     "content_hash": "50f9f84358267f1c899c429c908a0d36f7e7e1da31b0f80c31321fad0fece156",
     "first_seen": "2026-08-23T13:31:27.664301",
@@ -4804,7 +4888,7 @@
   "https://www.kleinerperkins.com/perspectives/isomorphic-labs-engineering-biology-with-ai": {
     "content_hash": "2b5eb1fbcb0a2da7e6dec4591bed7426f9bb94550f8ac685c05272716ead7a7b",
     "first_seen": "2026-11-22T20:09:26.506813",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Isomorphic Labs: Engineering Biology with AI",
     "vc_firm": "Kleiner Perkins"
   },
@@ -4822,6 +4906,20 @@
     "title": "K2 Space: Building Bigger",
     "vc_firm": "Kleiner Perkins"
   },
+  "https://www.kleinerperkins.com/perspectives/litellm-the-worlds-most-popular-ai-gateway": {
+    "content_hash": "06d06b2ef1914781dbd732712002310cabeb3fa950e41c460ad41ce9fcc6a46d",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "LiteLLM: The World\u2019s Most Popular AI Gateway",
+    "vc_firm": "Kleiner Perkins"
+  },
+  "https://www.kleinerperkins.com/perspectives/litellm-the-worlds-most-popular-ai-gateway-2": {
+    "content_hash": "bb906f6548a421335de3ea0c6928bfccb3513b469b05cad077881b23ae22712b",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "LiteLLM: The World\u2019s Most Popular AI Gateway",
+    "vc_firm": "Kleiner Perkins"
+  },
   "https://www.kleinerperkins.com/perspectives/meet-glean": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
@@ -4832,7 +4930,7 @@
   "https://www.kleinerperkins.com/perspectives/meet-rippling-ai": {
     "content_hash": "fc8a8b86eb8f24090b6d50b0c18c70bc1f4f7a506035ed9da7836d9e542c9f2e",
     "first_seen": "2026-10-04T17:18:25.837004",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Meet Rippling AI",
     "vc_firm": "Kleiner Perkins"
   },
@@ -4874,105 +4972,105 @@
   "https://www.kleinerperkins.com/perspectives/vibhav-altekar-on-building-saronic-and-scaling-autonomous-defense-systems": {
     "content_hash": "b183a197f59ecef19b24b2bfd95a2560af24366a4188ae13aa2a50d121e7eb9a",
     "first_seen": "2026-09-20T16:41:27.713262",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Vibhav Altekar on Building Saronic and Scaling Autonomous Defense Systems",
     "vc_firm": "Kleiner Perkins"
   },
   "https://www.nea.com/blog/4-ways-autonomous-ai-is-transforming-engineering-systems": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI Stack Series: 4 System-Based Shifts Redefining the Engineering Org",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/after-assembly-line-finance": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "After Assembly Line Finance",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/ai-in-corporate-finance": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "5 Lessons for Harnessing AI in Corporate Finance",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/ai-internet-monetization": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Monetization of the AI Internet",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/fintechs-next-chapter": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Fintech\u2019s Next Chapter: Our Thesis",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/future-of-banking-opportunities-neobanks": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Opportunities for the Next Generation of Neobanks",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/golden-analytics-data-deserves-better": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Golden Analytics: Data Deserves Better",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/how-spektr-is-building-the-compliance-infrastructure-layer-for-the-ai-era": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How spektr is Building the Compliance Infrastructure Layer for the AI Era",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/kaizen-designing-the-way-to-better-public-services": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "How Kaizen is Designing the Way to Better Public Services",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/remembering-dick-kramlich": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Remembering Dick Kramlich",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/stablecoin-remittance-use-case": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Remittances: A Case Study in Stablecoin Utility",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/the-ai-neolab-wild-west": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Neolab Wild West",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/tomorrows-titans-vertical-ai": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Tomorrow\u2019s Titans: Vertical AI",
     "vc_firm": "NEA"
   },
   "https://www.nea.com/blog/twelve-labs-multimodal-ai-investment": {
     "content_hash": null,
     "first_seen": "2026-08-08T15:00:21.573483",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Twelve Labs: AI that understands videos like humans do",
     "vc_firm": "NEA"
   },
@@ -4986,21 +5084,21 @@
   "https://www.sequoiacap.com/article/2026-this-is-agi": {
     "content_hash": "5bd29838828379c96abe06580c85919e27ca2dd5fbf481374aafc66b7b9a45f7",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "2026: This is AGI",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/access-granted": {
     "content_hash": "a8e5c968a65eb1c3010de7f2e3916d89eaa2d0fe69edfdc2cc22c2922f0c241b",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Access Granted",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/ai-ascent-2026": {
     "content_hash": "b647bd78cd406e91168f16e425afffb8e8fec4434c037ff7e942246bda5421d4",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "AI Ascent 2026",
     "vc_firm": "Sequoia"
   },
@@ -5021,14 +5119,14 @@
   "https://www.sequoiacap.com/article/all-systems-nominal-nominal-spotlight": {
     "content_hash": "d98d8aca92dcd7301258c83e05fd52766f5d7d77334ecdbeeedd9db4cf2434e1",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "All Systems Nominal",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/americas-open-model-paradox": {
     "content_hash": "a538f6661af17f901a9387059a5dfbf755f6f964c292f9547df2c80d952d7b11",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "America\u2019s Open-Model Paradox",
     "vc_firm": "Sequoia"
   },
@@ -5042,28 +5140,28 @@
   "https://www.sequoiacap.com/article/blues-makes-every-thing-smarter": {
     "content_hash": "cc5e82309962b390029c047e91241f55525b1cf57d0c057efc69ee4ff441add6",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Blues Makes Every Thing Smarter",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/cresta-from-stanford-research-to-ai-at-work": {
     "content_hash": "f1da52e106a801f6e1b65bce4692f86ad7d0d4317691dbfee5d97a0e88ca61e7",
     "first_seen": "2026-11-08T18:13:37.143275",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Cresta: From Stanford Research to AI at Work",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/cyera-and-oasis-stronger-together": {
     "content_hash": "059375379ddcf4a36ac6d301b20326970adda9da0ebffecb3924c4e770073bd6",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Cyera and Oasis: Stronger Together",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/from-hierarchy-to-intelligence": {
     "content_hash": "423267ffe6caa1962e6521fd82a75e2de43374b3feb4624d8507f64a7efa4529",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "From Hierarchy to Intelligence",
     "vc_firm": "Sequoia"
   },
@@ -5077,14 +5175,14 @@
   "https://www.sequoiacap.com/article/listen-labs-and-salesforce-hear-your-customers": {
     "content_hash": "5f57be82153a252e65bec5eccdf3b7344df656a2fef3b4c94575b0a44dc394de",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Listen Labs and Salesforce: Hear Your Customers",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/listen-to-the-market": {
     "content_hash": "5a9c644547b123c4c9f375266076395c4bd1222ceae64f583162b51f0b39bf2b",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Listen to the Market",
     "vc_firm": "Sequoia"
   },
@@ -5098,7 +5196,7 @@
   "https://www.sequoiacap.com/article/own-your-intelligence-a-how-to-guide": {
     "content_hash": "65be110d9ae19ea887d8cabd331022d7cea9679accba145d350466c8082547f9",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Own Your Intelligence: A How-To Guide",
     "vc_firm": "Sequoia"
   },
@@ -5112,77 +5210,77 @@
   "https://www.sequoiacap.com/article/partnering-with-air-securing-the-ai-supply-chain": {
     "content_hash": "b3c4fb281b5543cc3916b37face3aaac7129502d5c1347d1692ab6606bed8da5",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Air: Securing the AI Supply Chain",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-auctor": {
     "content_hash": "936f3649378db71b6bdbf1bef5fae19af6c162662ec8ad6c2e10c34df3f56f23",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Auctor: AI Autopilot for Software Implementation",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-blacksmith": {
     "content_hash": "7da3c8864a44c3234eba1dade1b63740f0f31e8927ef92ea3e8358d5006bfe0f",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Blacksmith",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes": {
     "content_hash": "3cbeea7d0343b3a7ab83759b9064749e00e1d5b26ff19727da7209b693c654fc",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Bunkerhill Health: AI Agents that Improve Patient Outcomes",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-catalyst-turning-ideas-into-trades": {
     "content_hash": "01c5965a54976df88b9c08d6fd30cfcd85c4d8d6c0019a8c5ade45c863cb5657",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Catalyst: Turning Ideas into Trades",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-corma-closing-the-defensive-cybersecurity-gap": {
     "content_hash": "611d24af2ac1f62759c0eb4c1edc37dc1898c07b72cbc50bbec6f2640b2c2cb5",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Corma: Closing the Defensive Cybersecurity Gap",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-cymphony-security-unlocks-adoption": {
     "content_hash": "b64736a8002a958077ca3a7850c2fb4f62cc5fdf5b2681571cd271d33a1b8f74",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Cymphony: Security Unlocks Adoption",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-edelbyte-data-infrastructure-that-keeps-up-with-ai-s-curiosity": {
     "content_hash": null,
     "first_seen": "2026-11-08T18:13:37.143275",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Edelbyte: Data Infrastructure That Keeps Up With AI's Curiosity",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-edra-context-for-agents-at-scale": {
     "content_hash": "93a522b4ffbb0d6667f729bc902bcbba6231ae47e4da7f803c0b1db63e362135",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Edra: Context for Agents at Scale",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-empirik-building-the-autonomous-infrastructure-engineer": {
     "content_hash": "d9345ee91f9022d4bf6656570cc2df68e95fa015851c8b255d39d0781fda6066",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Empirik: Building the Autonomous Infrastructure Engineer",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-etched-building-the-inference-machine": {
     "content_hash": "47e42ab538752ad6321e5d26080f6373dff7630655fdd9226a12c6582c77cee7",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Etched: Building the Inference Machine",
     "vc_firm": "Sequoia"
   },
@@ -5196,14 +5294,14 @@
   "https://www.sequoiacap.com/article/partnering-with-firetiger-validation-at-the-speed-of-ai": {
     "content_hash": "79c2200ed6f682ec971e60b88a1bee56556a4c1c82698f0c13eb787f0472836f",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Firetiger",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-flapping-airplanes": {
     "content_hash": "ab70cb154daea3a0ca1b36da57ce85e8d54055f63adcf4a407e8e2838be1b421",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering With Flapping Airplanes",
     "vc_firm": "Sequoia"
   },
@@ -5217,14 +5315,14 @@
   "https://www.sequoiacap.com/article/partnering-with-form-energy": {
     "content_hash": "d9550ea340093ff1e42d2db62ef85390a546b09ed14ee67f58e813442c16e882",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Form Energy: America\u2019s Battery Champion for the AI Grid",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience": {
     "content_hash": "5fe154b485ed5089d5d2dc2dc82f3d1e84ef3f0d01be9b193c632786c74ea428",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Ineffable Intelligence: A Superlearner for the Era of Experience",
     "vc_firm": "Sequoia"
   },
@@ -5238,7 +5336,7 @@
   "https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem": {
     "content_hash": null,
     "first_seen": "2026-11-29T21:09:27.451833",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
     "vc_firm": "Sequoia"
   },
@@ -5252,42 +5350,42 @@
   "https://www.sequoiacap.com/article/partnering-with-mecka": {
     "content_hash": "1df8c86d6c788895c5f88165fb8ce5312c9dd7f4264f5d9784970026c08d4294",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Mecka: Bringing AI to the Physical World",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era": {
     "content_hash": "47d83edc4a6765188d354376f9c73e0207fb7789688b47ad43db3e923cbce775",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering With Nuvacore: The CPU for the AI Era",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web": {
     "content_hash": "dc451a70e8645d33e571069c2f1109dec70cc506580690eaf1976431b74d9f5d",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Ora: The Agentic Web",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-pace-making-work-weightless": {
     "content_hash": "059d41034e2eb5528f4843a07f2a2d9fc039cf4609aa3e3e9a280ee661eebd4f",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Pace: Making Work Weightless",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-preview-lights-inference-action": {
     "content_hash": "a9d98ab20b3deb4ce0dc1017acedb1b4ab2a263826fa890b662043bc5e95a7d1",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Preview: Lights, Inference, Action",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-probook-ai-for-the-trades": {
     "content_hash": "c512399f72c0ddeefa54ec97805bb17814afb8e0ef9b03447e1f8691df7c691b",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Probook: AI for the Trades",
     "vc_firm": "Sequoia"
   },
@@ -5301,7 +5399,7 @@
   "https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future": {
     "content_hash": "875d8b50ca2c0195271df9defc9281c2d9d38a3fe23eec2ba8dbb785702051c6",
     "first_seen": "2026-12-06T21:05:12.286348",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Rangeview: The Foundry of the Future",
     "vc_firm": "Sequoia"
   },
@@ -5315,28 +5413,28 @@
   "https://www.sequoiacap.com/article/partnering-with-sable-closing-the-diffusion-gap": {
     "content_hash": "52925b14c95ba24ac09b5bdfb323c539822c307bd8ec0ca0e9c158cfc9fed616",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Sable: Closing the Diffusion Gap",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-sail-agents-without-limits": {
     "content_hash": "ab2057cac88513abc221fa973c92d44f4c03ae112118a39ac53c656a4a3a4c16",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Sail: Agents Without Limits",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-sandstone-an-ai-native-platform-for-in-house-legal-teams": {
     "content_hash": "c4f2f95c3ad38b4e99ade19796db3ad27367bc6d7ea86370810108edce1a7778",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Sandstone: An AI-Native Platform for In-House Legal Teams",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-scanner-every-log-tells-a-story-if-you-can-find-it-fast-enough": {
     "content_hash": "04131111cf0adc1849c2104fb70f9c47c9f290c21d839ed7ec8588173d610647",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Scanner: Every Log Tells a Story\u2014If You Can Find It Fast Enough",
     "vc_firm": "Sequoia"
   },
@@ -5361,24 +5459,38 @@
     "title": "Partnering with Sunflower Labs: Your Autonomous Eye in the Sky",
     "vc_firm": "Sequoia"
   },
+  "https://www.sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier": {
+    "content_hash": "0e4dc152c0396a7d8602e600fc363440cd8c42aae900d21898a59ffe45600d99",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Partnering with Tacit Labs: Advancing the Scientific Frontier",
+    "vc_firm": "Sequoia"
+  },
+  "https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients": {
+    "content_hash": "393d11d9f2bf7492663e283012f6e99540900f53e38a9b5a49c257d6c5c81460",
+    "first_seen": "2026-12-14T04:08:11.984995",
+    "last_seen": "2026-12-14T04:08:11.984995",
+    "title": "Partnering with Valkai: Closing the Gap Between Discovery and Patients",
+    "vc_firm": "Sequoia"
+  },
   "https://www.sequoiacap.com/article/partnering-with-waymo": {
     "content_hash": "6a720df3da64e2091f031d44f470115a02f9846c51d4f5a3aeda289c93c2ea0e",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Waymo to Reshape how the World Moves",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-whop": {
     "content_hash": "7455d4c717d74c86179bf683effbd8cc0a7fbd3177b9177dacbea12c4173f833",
     "first_seen": "2026-10-25T16:57:58.620446",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with Whop: Bet on Yourself",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/partnering-with-withcoverage-insurance-as-it-should-be": {
     "content_hash": "3e2c5546ec2efb2447adf400d3c2838e07967218398714f8861e2740ef6150d0",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Partnering with WithCoverage: Insurance As It Should Be",
     "vc_firm": "Sequoia"
   },
@@ -5399,14 +5511,14 @@
   "https://www.sequoiacap.com/article/services-the-new-software": {
     "content_hash": "c1bbb5756705946b34e2ceb01c21bb642fa81d4281a66948c9df7d66ba4dd085",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Services: The New Software",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/standard-intelligence-training-general-intelligence-in-pixel-space": {
     "content_hash": "9fac62162fff1ab39d1f87e089cc244f1f85be54a6695476f1a6104802452234",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "Standard Intelligence: Training General Intelligence in Pixel Space",
     "vc_firm": "Sequoia"
   },
@@ -5427,28 +5539,28 @@
   "https://www.sequoiacap.com/article/the-cognitive-revolution": {
     "content_hash": "7294f6de84b067c6c9603d2e170be6ebe35af2e877e15cb49c4a6b88d451d468",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Cognitive Revolution",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/the-most-precious-resource": {
     "content_hash": "c8cb3856e28201c5e470015561f974b18c064669f1eb84fddb2e7c238c958b4f",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Most Precious Resource",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/the-opening-midgame-and-endgame-in-startups": {
     "content_hash": "efee2225b90c155cb37cdb58563866687001e5b78d20dcdb2272428fe4e1ef23",
     "first_seen": "2026-08-23T13:31:27.664301",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "The Opening, Midgame and Endgame in Startups",
     "vc_firm": "Sequoia"
   },
   "https://www.sequoiacap.com/article/typesafe-the-jevolution": {
     "content_hash": "9ba22dedfff8b82144d73e0c59969bbe4d49089b26d36984ea352efd82139ae8",
     "first_seen": "2026-10-18T16:21:56.513415",
-    "last_seen": "2026-12-06T21:05:12.286348",
+    "last_seen": "2026-12-14T04:08:11.984995",
     "title": "TypeSafe: The Jevolution",
     "vc_firm": "Sequoia"
   },
